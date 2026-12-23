@@ -26,7 +26,7 @@ const maintainer = MAINTAINER;
       <figure class="support-note">
         <span class="support-note-icon"><Icon name="heart" size={22} /></span>
         <blockquote>
-          <p>{w.note}</p>
+          {w.note.map((p) => <p>{p}</p>)}
         </blockquote>
         <figcaption><span class="support-avatar" aria-hidden="true">R</span> <a href={maintainer.url}>Raffaele</a></figcaption>
       </figure>

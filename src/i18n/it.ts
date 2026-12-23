@@ -84,7 +84,10 @@ export const it: Words = {
     h1: 'Sostieni Family',
     ledeHtml: '<strong>Family è gratis, e lo resterà.</strong> Come OpenTodo e Read è open source, senza piani a pagamento, senza funzioni «pro» e senza pubblicità. Quello che dai va a tutto l’ecosistema OpenTodo: i server, i domini e l’AI che aiuta a costruirlo.',
     monthly: 'Puoi dare una volta sola oppure ogni mese.', costs: 'Quanto costa tenerlo in piedi',
-    note: 'Per anni ho preso dalla comunità open source: strumenti, librerie, risposte, idee, le sere e i fine settimana di altre persone. OpenTodo è il mio modo di restituire qualcosa. Quindi non mi aspetto niente in cambio, e continuo volentieri a pagarlo di tasca mia.',
+    note: [
+      'Da anni costruisco sul lavoro open source di altre persone: i loro strumenti, le loro risposte, le loro sere e i loro fine settimana. OpenTodo è il mio modo di restituirne un po’.',
+      'È gratis, e niente è riservato a chi dona. Se ti è utile e ti va di contribuire, il tuo sostegno aiuta a pagare i server, le demo e i costi degli app store, e mi regala qualche sera in più per lavorarci. Se non puoi, va benissimo così. Goditi l’app.',
+    ],
     other: 'Altri modi per aiutare',
     waysHtml: {
       star: 'Una stella su <a href="{repo}" data-star>GitHub</a>, così altri la trovano',

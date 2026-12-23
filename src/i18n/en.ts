@@ -84,7 +84,10 @@ export const en = {
     h1: 'Support Family',
     ledeHtml: '<strong>Family is free, and it will stay free.</strong> Like OpenTodo and Read, it is open source, with no paid tier, no "pro" features and no ads. What you give goes to the whole OpenTodo ecosystem: its servers, its domains and the AI that helps build it.',
     monthly: 'Both take a one-off amount or a monthly membership.', costs: 'What it costs to run',
-    note: 'For years I\'ve taken from the open-source community: tools, libraries, answers, ideas, other people\'s evenings and weekends. OpenTodo is my way of giving something back. So I don\'t expect anything in return, and I\'m happy to keep paying for it myself.',
+    note: [
+      'I\'ve been building on other people\'s open-source work for years: their tools, their answers, their evenings and weekends. OpenTodo is my way of giving some of that back.',
+      'It\'s free, and nothing is locked behind a donation. If it\'s useful to you and you\'d like to chip in, your support helps pay for the servers, the demos and the app store fees, and it buys me a few more evenings to work on it. If you can\'t, that\'s completely fine. Enjoy the app.',
+    ],
     other: 'Other ways to help',
     waysHtml: {
       star: 'A star on <a href="{repo}" data-star>GitHub</a>, so other people find it',
