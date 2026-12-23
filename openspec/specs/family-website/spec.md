@@ -6,7 +6,7 @@ The public website of OpenTodo Family at family.open-todo.app: what Family does,
 ## Requirements
 
 ### Requirement: Family is visibly part of the OpenTodo ecosystem
-Every page SHALL open with the ecosystem bar, above the header: the marks and names of OpenTodo, Family and Read, Family marked as the current one, the others linking to their own websites. The site SHALL use OpenTodo's design tokens, its Inter font and its icon set.
+Every page SHALL open with the ecosystem bar, above the header: the marks and names of OpenTodo, Family and Read, Family marked as the current one, the others linking to their own websites (to their Italian home from an Italian page), and a link to the page of OpenTodo's website that says how the three fit together (`https://open-todo.app/ecosystem/`). The site SHALL use OpenTodo's design tokens, its Inter font and its icon set.
 
 #### Scenario: A visitor on a phone
 - **WHEN** a visitor opens any page at 360 px wide without JavaScript
