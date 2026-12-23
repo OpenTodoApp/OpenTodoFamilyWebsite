@@ -1,0 +1,19 @@
+---
+// The ecosystem bar: one thin line above the header on every page, naming the three apps of the
+// OpenTodo ecosystem with their marks, Family marked as the one you are on. The same bar is on
+// OpenTodo's website and OpenTodo Read's; keep the three alike.
+import Mark from './Mark.astro';
+import Icon from './Icon.astro';
+import { ECOSYSTEM, ECOSYSTEM_PAGE } from '../lib/site';
+---
+<nav class="eco-bar" aria-label="The OpenTodo ecosystem">
+  <div class="wrap eco-bar-inner">
+    <span class="eco-bar-label">The OpenTodo ecosystem</span>
+    <ul>
+      {ECOSYSTEM.map((a) => (
+        <li><a href={a.href} aria-current={a.id === 'family' ? 'page' : undefined}><Mark app={a.id} size={15} /><span>{a.name}</span></a></li>
+      ))}
+    </ul>
+    <a class="eco-bar-more" href={ECOSYSTEM_PAGE}>How they fit <Icon name="arrow-right" size={14} /></a>
+  </div>
+</nav>

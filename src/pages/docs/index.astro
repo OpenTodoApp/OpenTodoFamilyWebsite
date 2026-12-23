@@ -1,0 +1,28 @@
+---
+// The guides, from the app's docs/ (npm run guide:sync), in its order.
+import Base from '../../layouts/Base.astro';
+import { ABOUT, guides } from '../../lib/guide';
+import { SITE } from '../../lib/site';
+const pages = await guides();
+const groups = [...new Set(pages.map((p) => p.data.group))];
+---
+<Base title="Guides" description="Guides for OpenTodoFamily: install it with Docker or on your home server, live with it, and keep it running.">
+  <div class="page-head">
+    <div class="wrap">
+      <h1>Guides</h1>
+    </div>
+  </div>
+  <section class="lp-sec docs-sec">
+    <div class="wrap">
+      {groups.map((g) => (
+        <Fragment>
+          <h2 class="docs-group">{g}</h2>
+          <ul class="docs-grid">
+            {pages.filter((p) => p.data.group === g).map((p) => <li><a href={`/docs/${p.id}/`}><strong>{p.data.title}</strong><span>{ABOUT[p.id]}</span></a></li>)}
+            {g === 'Keep it running' && <li><a href={SITE.security}><strong>Security</strong><span>What is protected, and how.</span></a></li>}
+          </ul>
+        </Fragment>
+      ))}
+    </div>
+  </section>
+</Base>

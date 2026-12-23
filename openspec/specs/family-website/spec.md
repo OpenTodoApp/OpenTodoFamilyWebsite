@@ -1,0 +1,55 @@
+# family-website Specification
+
+## Purpose
+The public website of OpenTodoFamily at family.open-todo.app: what Family does, how to run it, its guides, and that it is an app of the OpenTodo ecosystem.
+
+## Requirements
+
+### Requirement: Family is visibly part of the OpenTodo ecosystem
+Every page SHALL open with the ecosystem bar, above the header: the marks and names of OpenTodo, Family and Read, Family marked as the current one, the others linking to their own websites. The site SHALL use OpenTodo's design tokens, its Inter font and its icon set.
+
+#### Scenario: A visitor on a phone
+- **WHEN** a visitor opens any page at 360 px wide without JavaScript
+- **THEN** the ecosystem bar shows the three apps with their marks in one line, Family marked as current, and the others link to their sites
+
+### Requirement: A light home
+The home page SHALL say what Family is in one title and one sentence, show the kitchen tablet and a phone, then a few real screens with one short text each, how Family relates to OpenTodo, and the way in: the demo and Run it. Detail SHALL live on the other pages.
+
+#### Scenario: A first visit
+- **WHEN** a visitor opens the home page at 360 px wide without JavaScript
+- **THEN** they see what Family is, real screens in their colour scheme and how to try it, without horizontal scroll
+
+### Requirement: Pages of the site
+The site SHALL have a home page (`/`), Features (`/features/`), Run it (`/run/`), Guides (`/docs/`), Support (`/support/`), Privacy (`/privacy/`) and a 404 page. The header SHALL link Features, Run it, Guides, Support and Try the demo (`https://demo-family.open-todo.app`), the only primary button in it. Below 768 px the links SHALL sit in a menu that opens without JavaScript.
+
+#### Scenario: The menu without JavaScript
+- **WHEN** a visitor at 360 px with JavaScript off opens the menu
+- **THEN** the links to the pages are shown
+
+### Requirement: Features
+The Features page SHALL list what the app's latest release does, grouped, each with a sentence and a link to the guide that explains it, and real screens of the app in light and dark.
+
+#### Scenario: From a feature to its guide
+- **WHEN** a visitor chooses a feature's title
+- **THEN** they land on the part of the guide that explains it
+
+### Requirement: Run it
+The Run it page SHALL give the shortest way to a working home with Docker, the command for who already has OpenTodo with the version it needs, and a link for every platform of the app's platform guide.
+
+#### Scenario: A home server
+- **WHEN** a visitor with Unraid opens the page at 360 px wide
+- **THEN** they find Unraid among the platforms, and it opens its section of the guide
+
+### Requirement: Guides
+The site SHALL show the app's guides (`docs/` in its repository, copied by `npm run guide:sync`) at `/docs/<guide>/`, in the app's order, with links between them kept on the site and links to other files leading to the repository. A guide with more than five sections SHALL open with its contents.
+
+#### Scenario: A link between two guides
+- **WHEN** a visitor follows a link from one guide to a section of another
+- **THEN** they stay on the site and land on that section
+
+### Requirement: Private
+The site SHALL set no cookies and load no third-party script except the self-hosted Umami, and only once it has an id of its own. The footer and the privacy page SHALL say whether visits are counted.
+
+#### Scenario: No analytics id yet
+- **WHEN** `SITE.analytics.websiteId` is empty
+- **THEN** no page loads the analytics script, and the footer says "No cookies, no tracking."

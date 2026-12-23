@@ -1,0 +1,23 @@
+schema: spec-driven
+
+# Project context: constraints that must guide every OpenSpec artifact in this
+# repository. Discoverable facts belong in AGENTS.md and README.md.
+context: |
+  This repository is the public website of OpenTodoFamily (https://github.com/OpenTodoApp/OpenTodoFamily),
+  a self-hosted home app of the OpenTodo ecosystem: chores, shopping, meals and dates for people who
+  live together, kept in a workspace of their OpenTodo server. The site lives at
+  https://family.open-todo.app and is deployed with Coolify. It follows OpenTodo Read's website
+  (OpenTodoApp/OpenTodoReadWebsite) in look, structure and rules; when in doubt, do what that site does.
+  Principles every change must respect:
+  - One ecosystem: every page says that Family belongs to OpenTodo (the ecosystem bar, the marks, the
+    tokens and type of OpenTodo), and links the other apps of the ecosystem.
+  - Honest: describe only what the app's latest release does. Screenshots are taken from the real app
+    (scripts/app-shots.mjs), never drawn.
+  - Fast, private, accessible: static output, pages readable without JavaScript, no
+    third-party scripts except the self-hosted analytics (Umami, no cookies), WCAG 2.2 AA in light and dark from 360 px wide.
+
+rules:
+  specs:
+    - Every requirement about a page states its behaviour at phone width and without JavaScript
+  tasks:
+    - Each task names the check, command or observable page behaviour that verifies it

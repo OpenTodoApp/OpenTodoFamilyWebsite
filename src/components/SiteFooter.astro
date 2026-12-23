@@ -1,0 +1,49 @@
+---
+// The footer: Family's name tied to the ecosystem, three short link groups, one line of licences.
+import Mark from './Mark.astro';
+import Icon from './Icon.astro';
+import { ECOSYSTEM, ECOSYSTEM_PAGE, SITE } from '../lib/site';
+import type { IconName } from '../lib/icons';
+const year = new Date().getFullYear();
+const groups: [string, [string, string][]][] = [
+  ['Family', [['Features', '/features/'], ['Run it', '/run/'], ['Guides', '/docs/'], ['Why we made it', SITE.why], ['Try the demo', SITE.demo]]],
+  ['Ecosystem', [...ECOSYSTEM.filter((a) => a.id !== 'family').map((a) => [a.name, a.href] as [string, string]), ['How they fit', ECOSYSTEM_PAGE]]],
+  ['Project', [['Support Family', '/support/'], ['Source code', SITE.repo], ['Changelog', SITE.changelog], ['Security', SITE.security]]],
+];
+// Ways to help and follow, as on OpenTodo's website: plain links, nothing loaded from the services.
+const community: { label: string; href: string; icon: IconName }[] = [
+  { label: 'Buy me a coffee', href: SITE.coffee, icon: 'coffee' },
+  { label: 'Sponsor', href: SITE.sponsor, icon: 'heart' },
+  { label: 'Merch', href: SITE.merch, icon: 'shopping-cart' },
+  { label: 'Discord', href: SITE.discord, icon: 'messages-square' },
+  { label: 'X', href: SITE.x, icon: 'at-sign' },
+];
+---
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="/"><Mark app="family" size={22} /><span class="brand-name"><span class="brand-ot">OpenTodo</span>Family</span></a>
+        <p>Chores, shopping and meals for the people you live with. On your own server.</p>
+        <p class="footer-ot"><Mark app="opentodo" size={16} /><span>Made by the people who make <a href="https://open-todo.app">OpenTodo</a>.</span></p>
+      </div>
+      {groups.map(([title, items]) => (
+        <nav aria-label={title} class="footer-group">
+          <h2>{title}</h2>
+          <ul>{items.map(([label, href]) => <li><a href={href}>{label}</a></li>)}</ul>
+        </nav>
+      ))}
+    </div>
+    <nav class="footer-community" aria-label="Community">
+      <ul>{community.map((c) => <li><a href={c.href}><Icon name={c.icon} size={16} />{c.label}</a></li>)}</ul>
+    </nav>
+    <p class="footer-legal">
+      <span>© {year} the OpenTodo contributors</span>
+      <a href={`${SITE.repo}/blob/main/LICENSE`}>App AGPL-3.0</a>
+      <a href={`${SITE.siteRepo}/blob/main/LICENSE`}>Site MIT</a>
+      <a href={SITE.siteRepo}>Site source</a>
+      <a href="/privacy/">Privacy</a>
+      <span>{SITE.analytics.websiteId ? 'Visits counted with self-hosted Umami, no cookies.' : 'No cookies, no tracking.'}</span>
+    </p>
+  </div>
+</footer>
