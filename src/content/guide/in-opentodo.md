@@ -1,0 +1,69 @@
+---
+title: "What is in OpenTodo"
+group: "Live with it"
+order: 5
+---
+
+The home is one workspace of your OpenTodo, with ordinary lists, tasks and notes. Change something there and it changes here.
+Whatever works with OpenTodo works with your home's lists too, such as its apps, its
+[API](https://github.com/OpenTodoApp/OpenTodo/blob/main/docs/api.md) and its
+[Home Assistant integration](https://github.com/OpenTodoApp/OpenTodo/blob/main/docs/home-assistant.md). That last one has not
+been tried with a home yet: [tell us](https://github.com/OpenTodoApp/OpenTodoFamily/issues) how it goes.
+
+<div class="table-scroll" tabindex="0" role="region" aria-label="Table">
+
+| Here | In OpenTodo |
+| --- | --- |
+| A chore | a task in **Chores**, with a day and perhaps a repeat |
+| A room or area | a section of **Chores** |
+| Something to buy, and its aisle | a task in **Shopping**, and its section |
+| Another list | a project, shared with whoever sees it |
+| A person, and a role | a task in **People** |
+| A date | a task in **People**, in the section **Dates** |
+| A meal | a task with a day in **Meals**, in the section of that mealtime |
+| A recipe | a note in **Meals** |
+
+</div>
+
+The lists have these names in a home set up in English; in Italian they are Faccende, Spesa, Persone and Pasti. You can rename
+them. If you delete one, the app says so and offers to make it again.
+
+## Meals and recipes
+
+They are in the list **Meals** in OpenTodo: its sections are your meals, what you plan is a task with a day, a recipe is a
+note. Choose which meals you plan in Settings, or change the sections there: it is the same. Any note you write in that list
+is a recipe here. Put the ingredients in a list, under the heading "Ingredients" if there are other lists too.
+
+The weeks of the last year can be looked at, and planned again. A meal that repeats in OpenTodo, such as pizza every Friday,
+is changed there: clearing a week here leaves it.
+
+The server ticks off a meal once its day is over. It goes by its own clock: set [`TZ`](/docs/server/#settings), such as
+`TZ=Europe/Rome`, if meals leave OpenTodo too early or too late.
+
+## Dates
+
+Birthdays and other dates are in the section **Dates** of the list People in OpenTodo, made with the first one. Each is a
+task with a day, and the yearly ones repeat. Once a day is over the server moves a yearly date to the next year and ticks
+off the others.
+
+## Stars
+
+With **Settings → Stars for each person** on, a chore's value is the number field **Stars** of Chores (Stelle, Sterne),
+made the first time someone turns them on. A chore without a value, or with anything but a whole number from 1 to 10, is
+worth 1. When a day of a chore is done, OpenTodo keeps it as a finished task with the value of then, so changing the value
+later does not change what was done.
+
+Nobody's stars are stored: the app adds them up from the finished chores each time it reads the home. A finished chore
+counts for the name in **Who**, else for the account that completed it; for nobody when neither is someone of the home.
+"This week" starts on Monday and "this month" on the first, by the server's clock. Deleting finished chores in OpenTodo,
+or clearing completed ones, deletes their stars too.
+
+To show stars elsewhere, such as on a Home Assistant dashboard, read the finished tasks of Chores through OpenTodo's API
+and add them up the same way.
+
+## Turns and being away
+
+When everyone who takes turns has an account, OpenTodo hands the chore over by itself. As soon as one person has none, the
+order is in the field **Turns** of the chore, and this server hands over, also while nobody has the app open.
+
+Whoever is away has the days in the field **Away** in the list People. "Today" is the server's, see [`TZ`](/docs/server/#settings).

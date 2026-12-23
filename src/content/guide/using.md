@@ -1,0 +1,192 @@
+---
+title: "Using it"
+group: "Live with it"
+order: 4
+---
+
+Everything here can be tried in the [demo](https://demo-family.open-todo.app), without an account. Almost every change can be
+undone with the button that appears after it.
+
+## Today
+
+On a phone the first line is the day: what comes next, and dinner. Tap it for all appointments and meals. On a tablet or a
+computer the day is beside the chores. The next dates are at the end, or at the top when they are today or tomorrow.
+
+- **Yours** is what you look after. **I can't today** makes it anyone's, for that day only.
+- **Up for grabs** is what nobody has. **I'll take it** makes it yours, for that day only.
+- **Coming up** has what belongs to no room. The rest is in Cleaning.
+- **One at a time** goes through yours with nothing else on the screen: done, later, or not today.
+- The **calendar** at the top shows the next seven days: dates, appointments, meals and chores.
+- **+** adds a chore, once or again and again, also in turns. Under **More** it gets a room, and says what "done" means.
+
+When nothing is left, Today shows the faces of those who did something.
+
+**Stars** are off until someone turns them on, in **Settings → Stars for each person**. Then each chore is worth 1 to 10
+stars, set with **−** and **+** when it is added or changed, and 1 when nobody said. Whoever does a chore gets its stars.
+**Your stars** in Today says yours of this week, and opens everyone's: this week, this month and in all, in the home's
+order. On the kitchen tablet they open from **Stars** under the columns. Nobody is ranked, and stars buy nothing in the
+app: what a family does with them is up to them.
+
+## The cleaning plan
+
+In **Cleaning**, choose **Make the cleaning plan**. With rooms there already, it is **Add** beside them.
+
+1. **Which rooms?** Choose from those that are ready, or write another.
+2. **What, and how often?** Each room proposes what to clean. Leave out what you do not need, and name a cleaning day if
+   there is one.
+3. **Who?** Anyone, one person, or several in turns.
+
+The first days are spread over four weeks, so there is little to do on each. **Cleaning** shows what is due, the next
+days, and each room with all its things and when each was last done. What is due is in Today as well, and can be ticked in
+either place.
+
+The count starts again when something is done, not on a fixed date. With a cleaning day, whatever comes back every week or
+more falls on that day.
+
+## Rooms and areas
+
+An area is anything someone looks after: a room, the pets, the garden. Open it, then **Change** beside who looks after it. Put
+someone else in your own place and they are asked first, and can say "Not now". Its chores follow whoever looks after it. A
+chore you gave to someone in particular stays theirs.
+
+## Turns, and being away
+
+A chore that repeats can go round between two or more people, with or without an account. Whoever does it has had their turn.
+
+Going away? Open your face in Home, **I'm away**, and give two days. Your turns go to the next person, what only you do
+becomes anyone's, and all of it comes back by itself when you do.
+
+## Lists
+
+**Shopping** comes first. Write "milk, 6 eggs and bread" and each thing goes to its aisle; move one once and the app
+remembers. The button above the list changes the aisles and their order.
+
+**+** makes another list: for a suitcase, a party, a present. Only you see it, or some people, or everyone. Sharing asks for
+your OpenTodo password, or an [admin token](/docs/install/#an-account-without-a-password) when your account has none. Whoever may not see a list finds no trace of it, and the shared tablet shows only those for everyone.
+
+What was ticked more than two days ago is behind **Show all**. **Use it again** makes everything that was ticked on a list to do once more: the suitcase for the next trip.
+
+Installed over https, lists open without a network, and what you tick is saved when it returns. Chores work the same way:
+see [Without a network](#without-a-network).
+
+## Without a network
+
+Over https, the app opens with what it last knew. You can tick chores, and tick, add and move things on lists. It waits on
+that device, also when you close the app, and is sent the next time the app is open with a network. A chore counts from the
+moment you ticked it, up to seven days back. If someone else did it meanwhile, it is done once.
+
+Everything else needs the network, such as taking a chore or planning a meal, and the app says when it was not saved.
+
+## Meals
+
+One week at a time, up to four weeks ahead. Choose a dish for a meal and say who cooks; the app proposes what you have not
+eaten for longest. The **⋯** of a day moves, copies or clears it, and the one of the week does the same for all seven days. In a
+week that is over, **Plan this week again** fills what is free.
+
+**Recipes** are beside the week. **Put on the shopping list** adds the ingredients that are not there yet.
+
+Which meals you plan is in **Settings**.
+
+## Dates
+
+In **Home**, **Add a date**: a birthday, a trip, a school play. Today shows the next two within two weeks, the kitchen tablet
+three within a month, and Home all of them.
+
+Open a birthday and choose **Ideas for the present** to make a list for everyone with an account except that person. Phones with
+notifications on are told a week before, except theirs.
+
+## People
+
+**Home** shows who lives here. **Add** has two ways:
+
+- **With an account:** the members of the OpenTodo workspace who are not in the home yet. The first time, the owner of the
+  workspace gives their OpenTodo password (or an [admin token](/docs/install/#an-account-without-a-password)), because the
+  lists are shared with that person. **Invite with a link** is for someone who is not in the workspace: when they have
+  accepted, add them.
+- **Without an account:** a name, and a photo or a drawing, for small children or whoever uses only the shared screen.
+
+Someone without an account who gets their first phone: open them, **Connect an account**. What they look after stays.
+
+**A photo or a drawing:** open your face in Home or in Settings, then **Photo or drawing**. Move and enlarge a photo until the
+face is in the circle; only that square leaves your phone. Whoever may change people does it for those without an account.
+
+**Remove** signs someone out of this app everywhere. To take them out of the workspace too, do it in OpenTodo: until then
+they still see the home's lists there.
+
+**Roles** are optional. One says whether its people may change people and roles, and whether they may change chores and areas.
+Ticking, taking and shopping are always allowed.
+
+## Someone who helps now and then
+
+A grandmother on Tuesdays, a babysitter, a neighbour who feeds the cat: add them under **Home** without an account, open
+their page and choose **Make the link**, for a day, a week or a month. Send it to them, and let them open it on their own
+phone.
+
+They see Today and the lists for everyone, and can take, tick and give back chores and add to and tick on lists, always as
+themselves. Nothing else: no other screens, no settings, no people. What they do appears in OpenTodo as done by whoever made
+the link, with their name on the chore.
+
+The link ends by itself, when you choose **Stop the link**, when you make a new one, when they are removed, and when whoever
+made it signs out everywhere. Their phone is then signed out too.
+
+## A screen for the whole home
+
+Open the app on a tablet, sign in, then **Settings → This device is for → The whole home**. It asks who did what, has large
+text, and shows only lists that are for everyone. It cannot change people, roles or rooms. To make it yours again, sign in
+again.
+
+On this screen each person has a large column, with their face and what they still have today; a touch on a row ticks it.
+Chores that are anyone's are under the columns, and asks who did it. A touch on a face goes through that person's chores
+one at a time, with large pictures, and comes back to everyone when they are done. Requests between people wait in a line
+under the columns. To change a chore from the tablet, open it in **Cleaning**.
+
+Each chore has a picture, guessed from its title, or from its room. To choose another, open the chore, **Change**, and
+under **More** pick one; **Guess it from the title** goes back to the guess. **Home → Order on the kitchen tablet** sets the
+order of the columns: without one, people without an account come first, then the others by name.
+
+After three minutes without a touch it shows the time, the next appointment, dinner and who has what, to be read from the door.
+A touch brings the app back and does nothing else. **Settings → Show it now** shows it at once.
+
+From 6 to 22 the screen stays on, if the app is open over https and the browser allows it. At night the tablet follows its own
+settings. Turn it off in **Settings** if the tablet runs on its battery.
+
+## Your home's own look
+
+In **Settings → Your home**, choose one of ten colours, and a picture if you like. Every device follows. The picture is softly
+behind the title of each screen, and fills the kitchen tablet when nobody touches it. Whoever may change people may change this.
+
+**Light or dark** is for each device.
+
+## On your phone
+
+The app must be [opened over https](/docs/server/#https).
+
+- **iPhone and iPad:** in Safari, Share, **Add to Home Screen**.
+- **Android:** in Chrome, the menu, **Install app** or **Add to Home screen**.
+
+The icon opens the page that you were on: save one from Meals for the kitchen, or one from a list. On an iPhone or iPad each
+icon asks you to sign in once.
+
+**Notifications** are in Settings, for each phone, and off until you turn them on. On an iPhone, open the app from the Home
+Screen first. You are told when someone asks you something or answers you, once a day at an hour you choose if you have
+chores, and a week before a birthday. They never say whose or what, because they show on a locked screen.
+
+In the **app** for Android, iPhone and iPad ([Apps](https://github.com/OpenTodoApp/OpenTodoFamily/blob/main/docs/apps.md)) nothing needs the Home Screen. The daily one is kept on
+the phone and arrives on time, even without a network; the others reach the app when it looks at your server, about every
+half hour on Android and when iOS allows on an iPhone, so they can come later than in a browser.
+
+## Calendars
+
+They need OpenTodo 1.21.1 or later; with an older one, Settings does not mention them. The owner of OpenTodo turns them on
+there once, in **Settings → Integrations → Calendars → Feeds**, unless you installed both with our Compose file.
+
+In **Settings → Calendars**, add a calendar by its address, often called secret or iCal address and ending in `.ics`, and say
+whose it is. OpenTodo reads it, usually once an hour, and everyone here sees its events in Today. Nothing is ever written to it.
+
+Tap an appointment to say **who drops off and who picks up**: a person, or anyone. Each is a chore of that day, with the
+appointment's time, and moves along when the appointment moves to another day. Tap a chosen face again to take it away. If the
+appointment is cancelled, remove its chores yourself.
+
+The address stays with the person who added it, in their OpenTodo account: nobody else sees it, and the calendar goes when
+they leave the workspace. One shared with the workspace in OpenTodo itself shows here too. OpenTodo does not open addresses
+in your own network unless its owner allows it, in **Settings → Integrations → Webhooks**.

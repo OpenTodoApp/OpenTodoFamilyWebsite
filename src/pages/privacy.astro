@@ -1,0 +1,35 @@
+---
+// /privacy/: what the app, the demo and this website do with data. The app's part mirrors SECURITY.md and docs/server.md
+// in its repository; a change there changes this page.
+import Base from '../layouts/Base.astro';
+import { SITE } from '../lib/site';
+
+const updated = '2026-12-23';
+const day = (s: string) => new Date(`${s}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+---
+<Base title="Privacy policy" description="What OpenTodoFamily, its demo and this website do with your data: it stays on your own server, and nothing is sent to the developer.">
+  <section class="page-head">
+    <div class="wrap narrow">
+      <h1>Your home stays on your server.</h1>
+      <p class="lede">OpenTodoFamily is software you run yourself. The developer runs no service that your home’s data passes through. Last updated on {day(updated)}.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top: 0">
+    <div class="wrap narrow prose">
+      <h2>The app and its server</h2>
+      <p>The OpenTodoFamily server talks to your OpenTodo, where chores, lists and meals are kept. It keeps sign-ins, its settings, people’s photos and the home’s picture on the machine you run it on. It sends no telemetry. Beyond your OpenTodo it contacts only what you turn on: the push service of a browser (Apple’s, Google’s, Mozilla’s or Microsoft’s) for notifications, and your Mealie. Notifications never say whose or what. What protects it is in <a href={SITE.security}>Security</a>. Whoever runs a server is responsible for the data on it.</p>
+
+      <h2>The public demo</h2>
+      <p>The demo at <a href={SITE.demo}>demo-family.open-todo.app</a> needs no account. What you do there stays in your browser and starts again every day.</p>
+
+      <h2>This website</h2>
+      {SITE.analytics.websiteId
+        ? <p>family.open-todo.app counts page views with a self-hosted instance of Umami. It sets no cookies and stores no personal data or IP addresses, and the counts never leave the developer's own server. The site loads no other third-party scripts.</p>
+        : <p>family.open-todo.app sets no cookies, counts no visits and loads nothing from third parties.</p>}
+
+      <h2>Changes and contact</h2>
+      <p>When this policy changes, the date above changes with it, and the history is public in <a href={SITE.siteRepo}>the website's repository</a>. For questions, open an issue on <a href={`${SITE.repo}/issues/new`}>the app's issue tracker</a>.</p>
+    </div>
+  </section>
+</Base>

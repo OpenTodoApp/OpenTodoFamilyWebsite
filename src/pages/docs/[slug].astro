@@ -1,0 +1,32 @@
+---
+// One guide. A long one opens with its contents.
+import { render, type CollectionEntry } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { ABOUT, guides } from '../../lib/guide';
+export async function getStaticPaths() {
+  const pages = await guides();
+  return pages.map((page, i) => ({ params: { slug: page.id }, props: { page, next: pages[i + 1] } }));
+}
+type Props = { page: CollectionEntry<'guide'>; next?: CollectionEntry<'guide'> };
+const { page, next } = Astro.props as Props;
+const { Content, headings } = await render(page);
+const contents = headings.filter((h) => h.depth === 2);
+---
+<Base title={page.data.title} description={`${page.data.title}. ${ABOUT[page.id]}`}>
+  <div class="page-head">
+    <div class="wrap narrow">
+      <p class="kicker"><a href="/docs/">Guides</a></p>
+      <h1>{page.data.title}</h1>
+    </div>
+  </div>
+  <div class="wrap narrow prose guide">
+    {contents.length > 5 && (
+      <nav class="toc" aria-labelledby="toc-title">
+        <h2 id="toc-title">On this page</h2>
+        <ul>{contents.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ul>
+      </nav>
+    )}
+    <Content />
+    {next && <p class="guide-next">Next: <a href={`/docs/${next.id}/`}>{next.data.title}</a></p>}
+  </div>
+</Base>

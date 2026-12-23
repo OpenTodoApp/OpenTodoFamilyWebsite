@@ -1,0 +1,50 @@
+// Every address the site links to, in one place. Facts about the app come from its repository
+// (README.md, docs/, CHANGELOG.md); re-read them when the app changes.
+const REPO = 'https://github.com/OpenTodoApp/OpenTodoFamily';
+export const SITE = {
+  name: 'OpenTodoFamily',
+  url: 'https://family.open-todo.app',
+  demo: 'https://demo-family.open-todo.app',
+  repo: REPO,
+  siteRepo: 'https://github.com/OpenTodoApp/OpenTodoFamilyWebsite',
+  changelog: `${REPO}/blob/main/CHANGELOG.md`,
+  security: `${REPO}/blob/main/SECURITY.md`,
+  /** Why we made it, on OpenTodo's blog. */
+  why: 'https://open-todo.app/blog/opentodofamily/',
+  coffee: 'https://buymeacoffee.com/pixari',
+  sponsor: 'https://github.com/sponsors/pixari',
+  // Plain links, as on OpenTodo's website: nothing is loaded from these services.
+  merch: 'https://opentodo.myspreadshop.de',
+  discord: 'https://discord.gg/mmSsuCRduD',
+  x: 'https://x.com/opentodoapp',
+  openTodoSupport: 'https://open-todo.app/support/',
+  /**
+   * Self-hosted Umami (no cookies), as OpenTodo's website: this website only; the app never loads analytics.
+   * Without an id nothing is loaded or counted, and the footer and the privacy page say so.
+   */
+  analytics: { src: 'https://analytics.pixari.dev/script.js', websiteId: '' },
+};
+
+/** The OpenTodo version the app needs (docs/install.md). */
+export const MIN_OPENTODO = '1.18';
+
+/** The OpenTodo ecosystem: the project's three apps, in the bar above the header on every page. */
+export const ECOSYSTEM = [
+  { id: 'opentodo', name: 'OpenTodo', href: 'https://open-todo.app' },
+  { id: 'family', name: 'Family', href: '/' },
+  { id: 'read', name: 'Read', href: 'https://read.open-todo.app' },
+] as const;
+export type AppId = (typeof ECOSYSTEM)[number]['id'];
+/** How the three apps fit together: a page of Read's website. */
+export const ECOSYSTEM_PAGE = 'https://read.open-todo.app/ecosystem/';
+
+/** The header's destinations. */
+export const NAV = [
+  { href: '/features/', label: 'Features' },
+  { href: '/run/', label: 'Run it' },
+  { href: '/docs/', label: 'Guides' },
+  { href: '/support/', label: 'Support' },
+];
+
+/** The maintainer (as OpenTodo's website, src/content/authors.json). */
+export const MAINTAINER = { name: 'Raffaele Pizzari', url: 'https://pixari.dev' };
