@@ -1,5 +1,5 @@
-// Takes the pictures of the app for this site, src/assets/shots/<name>-<light|dark>.png, from OpenTodoFamily's demo with
-// its made-up home. In OpenTodoFamily: cd web && npm ci && npm run dev:demo. Then, here:
+// Takes the pictures of the app for this site, src/assets/shots/<name>-<light|dark>.png, from OpenTodo Family's demo with
+// its made-up home. In OpenTodo Family: cd web && npm ci && npm run dev:demo. Then, here:
 //   node scripts/app-shots.mjs [http://localhost:5173] [name …]
 // The clock stands still on a Tuesday morning, so the same pictures come out each time.
 import { chromium } from '@playwright/test';

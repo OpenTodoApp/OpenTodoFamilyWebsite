@@ -3,7 +3,7 @@ schema: spec-driven
 # Project context: constraints that must guide every OpenSpec artifact in this
 # repository. Discoverable facts belong in AGENTS.md and README.md.
 context: |
-  This repository is the public website of OpenTodoFamily (https://github.com/OpenTodoApp/OpenTodoFamily),
+  This repository is the public website of OpenTodo Family (https://github.com/OpenTodoApp/OpenTodoFamily),
   a self-hosted home app of the OpenTodo ecosystem: chores, shopping, meals and dates for people who
   live together, kept in a workspace of their OpenTodo server. The site lives at
   https://family.open-todo.app and is deployed with Coolify. It follows OpenTodo Read's website

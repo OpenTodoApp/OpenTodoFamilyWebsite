@@ -1,7 +1,7 @@
 # family-website Specification
 
 ## Purpose
-The public website of OpenTodoFamily at family.open-todo.app: what Family does, how to run it, its guides, and that it is an app of the OpenTodo ecosystem.
+The public website of OpenTodo Family at family.open-todo.app: what Family does, how to run it, its guides, and that it is an app of the OpenTodo ecosystem.
 
 ## Requirements
 

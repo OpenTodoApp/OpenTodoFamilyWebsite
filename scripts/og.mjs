@@ -17,7 +17,7 @@ h1 { font-size: 78px; line-height: 1.04; letter-spacing: -0.04em; margin: 28px 0
 .url { position: absolute; bottom: 56px; right: 96px; font-size: 26px; color: #475569; }
 </style></head><body>
 <div class="top">${otd}<span>An app of the <strong style="color:#0f172a">OpenTodo</strong> ecosystem</span></div>
-<div class="name">${family}<span>OpenTodo<b>Family</b></span></div>
+<div class="name">${family}<span>OpenTodo <b>Family</b></span></div>
 <h1>The home belongs to everyone.</h1>
 <div class="url">family.open-todo.app</div>
 </body></html>`;

@@ -9,7 +9,7 @@ import { render } from 'astro:content';
 const { headings } = await render((await guides()).find((p) => p.id === 'platforms')!);
 const platforms = headings.filter((h) => h.depth === 2 && h.slug !== 'family-and-opentodo-together');
 ---
-<Base title="Run it yourself" description="One Docker Compose file starts OpenTodoFamily and the OpenTodo it works on, in about five minutes. Or install it on Unraid, Home Assistant, Synology and more.">
+<Base title="Run it yourself" description="One Docker Compose file starts OpenTodo Family and the OpenTodo it works on, in about five minutes. Or install it on Unraid, Home Assistant, Synology and more.">
   <div class="page-head">
     <div class="wrap narrow">
       <h1>At home in five minutes.</h1>
@@ -23,7 +23,7 @@ const platforms = headings.filter((h) => h.depth === 2 && h.slug !== 'family-and
         <pre tabindex="0" aria-label="Commands"><code>mkdir opentodofamily && cd opentodofamily
 curl -LO {SITE.repo}/releases/latest/download/compose.yaml
 docker compose up -d</code></pre>
-        <p>This starts OpenTodoFamily and the OpenTodo it works on.</p>
+        <p>This starts OpenTodo Family and the OpenTodo it works on.</p>
       </li>
       <li>
         <h2>Create the home</h2>

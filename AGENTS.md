@@ -1,6 +1,6 @@
-# Working on the OpenTodoFamily website
+# Working on the OpenTodo Family website
 
-The public website of [OpenTodoFamily](https://github.com/OpenTodoApp/OpenTodoFamily), at https://family.open-todo.app,
+The public website of [OpenTodo Family](https://github.com/OpenTodoApp/OpenTodoFamily), at https://family.open-todo.app,
 deployed with Coolify from the `Dockerfile`. It follows OpenTodo Read's website
 ([OpenTodoApp/OpenTodoReadWebsite](https://github.com/OpenTodoApp/OpenTodoReadWebsite)) in look, structure and rules: when
 in doubt, do what that site does, and read its code rather than guess.

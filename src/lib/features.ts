@@ -1,4 +1,4 @@
-// What OpenTodoFamily does, for /features/. Every line comes from the app's guides (docs/using.md, docs/mealie.md,
+// What OpenTodo Family does, for /features/. Every line comes from the app's guides (docs/using.md, docs/mealie.md,
 // docs/server.md); `shot` is a real screen (scripts/app-shots.mjs), `guide` where it is explained.
 import type { IconName } from './icons';
 export interface Feature { id: string; title: string; text: string; guide: string; icon?: IconName; shot?: string; alt?: string; wide?: boolean; end?: boolean }
