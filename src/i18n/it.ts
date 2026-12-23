@@ -4,7 +4,7 @@ export const it: Words = {
   chrome: {
     skip: 'Vai al contenuto', main: 'Principale', menu: 'Menu', demo: 'Prova la demo',
     ecosystem: 'L’ecosistema OpenTodo', fit: 'Come stanno insieme',
-    nav: { features: 'Funzioni', run: 'Installa', docs: 'Guide', support: 'Sostieni' },
+    nav: { features: 'Funzioni', run: 'Installa', docs: 'Guide', blog: 'Blog', support: 'Sostieni' },
     tagline: 'Faccende, spesa e pasti per chi vive con te. Sul tuo server.',
     madeByHtml: 'Fatto da chi fa <a href="{opentodo}">OpenTodo</a>.',
     groupEcosystem: 'Ecosistema', groupProject: 'Progetto', community: 'Community',

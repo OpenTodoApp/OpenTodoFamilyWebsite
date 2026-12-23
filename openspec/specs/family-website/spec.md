@@ -20,11 +20,15 @@ The home page SHALL say what Family is in one title and one sentence, show the k
 - **THEN** they see what Family is, real screens in their colour scheme and how to try it, without horizontal scroll
 
 ### Requirement: Pages of the site
-The site SHALL have a home page (`/`), Features (`/features/`), Run it (`/run/`), Guides (`/docs/`), Support (`/support/`), Privacy (`/privacy/`) and a 404 page. The header SHALL link Features, Run it, Guides, Support and Try the demo (`https://demo-family.open-todo.app`), the only primary button in it. Below 768 px the links SHALL sit in a menu that opens without JavaScript.
+The site SHALL have a home page (`/`), Features (`/features/`), Run it (`/run/`), Guides (`/docs/`), Support (`/support/`), Privacy (`/privacy/`) and a 404 page. The header SHALL link Features, Run it, Guides, the ecosystem's one blog on OpenTodo's website (`https://open-todo.app/blog/`), Support and Try the demo (`https://demo-family.open-todo.app`), the only primary button in it. Below 768 px the links SHALL sit in a menu that opens without JavaScript.
 
 #### Scenario: The menu without JavaScript
 - **WHEN** a visitor at 360 px with JavaScript off opens the menu
 - **THEN** the links to the pages are shown
+
+#### Scenario: The blog
+- **WHEN** a visitor chooses Blog in the header or the footer, from an English or an Italian page
+- **THEN** they land on `https://open-todo.app/blog/`, and from an Italian page the link says the blog is in English (`hreflang="en"`)
 
 ### Requirement: Features
 The Features page SHALL list what the app's latest release does, grouped, each with a sentence and a link to the guide that explains it, and real screens of the app in light and dark.
