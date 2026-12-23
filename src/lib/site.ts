@@ -22,7 +22,7 @@ export const SITE = {
    * Self-hosted Umami (no cookies), as OpenTodo's website: this website only; the app never loads analytics.
    * Without an id nothing is loaded or counted, and the footer and the privacy page say so.
    */
-  analytics: { src: 'https://analytics.pixari.dev/script.js', websiteId: '' },
+  analytics: { src: 'https://analytics.pixari.dev/script.js', websiteId: '73db3e5b-1a97-4420-a304-909524646fe5' },
 };
 
 /** The OpenTodo version the app needs (docs/install.md). */
