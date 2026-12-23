@@ -6,7 +6,6 @@ import Base from '../../layouts/Base.astro';
 import Icon from '../../components/Icon.astro';
 import CoffeeButton from '../../components/CoffeeButton.astro';
 import SponsorButton from '../../components/SponsorButton.astro';
-import DiscordButton from '../../components/DiscordButton.astro';
 import { MAINTAINER, SITE } from '../../lib/site';
 
 const maintainer = MAINTAINER;
@@ -16,8 +15,9 @@ const maintainer = MAINTAINER;
     <div class="wrap split">
       <div>
         <h1 id="support-title">Support Family</h1>
-        <p class="lede"><strong>Family is free, and it will stay free.</strong> Like OpenTodo and Read, it is open source, with no paid tier, no "pro" features and no ads. What you give goes to the whole OpenTodo ecosystem.</p>
+        <p class="lede"><strong>Family is free, and it will stay free.</strong> Like OpenTodo and Read, it is open source, with no paid tier, no "pro" features and no ads. What you give goes to the whole OpenTodo ecosystem: its servers, its domains and the AI that helps build it.</p>
         <div class="cta-row"><CoffeeButton /><SponsorButton /></div>
+        <p class="meta support-monthly">Both take a one-off amount or a monthly membership. <a href={SITE.openTodoSupport}>What it costs to run</a></p>
       </div>
       <figure class="support-note">
         <span class="support-note-icon"><Icon name="heart" size={22} /></span>
@@ -31,25 +31,15 @@ const maintainer = MAINTAINER;
 
   <section class="section" id="help" aria-labelledby="help-title">
     <div class="wrap">
-      <div class="support-callout">
-        <span class="support-note-icon"><Icon name="heart" size={22} /></span>
-        <h2 id="help-title">If you'd like to help</h2>
-        <p class="lede">If Family makes your home a little lighter and you'd like to chip in, it is genuinely appreciated. It pays for the servers, the domains and the AI that helps build the ecosystem.</p>
-        <div class="cta-row center"><CoffeeButton /><SponsorButton /></div>
-        <p class="meta support-monthly">Both take a one-off amount or a monthly membership.</p>
-        <p class="support-line"><Icon name="shopping-cart" size={18} /> <span><a href={SITE.merch} data-merch>Wear it</a>: tees, mugs and totes from the OpenTodo shop support the project.</span></p>
-        <p class="support-line"><Icon name="arrow-right" size={18} /> <span>What the maintainer promises and what it costs to run: <a href={SITE.openTodoSupport}>Support OpenTodo</a>.</span></p>
-      </div>
-
-      <p class="support-more">And if money isn't your thing (no judgement at all), these help just as much:</p>
+      <h2 id="help-title" class="support-more">Other ways to help</h2>
       <ul class="help-grid">
-        <li><Icon name="star" size={20} /> <span>a star on <a href={SITE.repo} data-star>GitHub</a>, so other people find it;</span></li>
-        <li><Icon name="send" size={20} /> <span>telling a friend, or writing about how you use it;</span></li>
-        <li><Icon name="flag" size={20} /> <span><a href={`${SITE.repo}/issues`}>reporting a bug</a> or suggesting a feature;</span></li>
-        <li><Icon name="git-branch" size={20} /> <span>improving the docs, or sending a pull request;</span></li>
-        <li><Icon name="messages-square" size={20} /> <span>saying hello on <a href={SITE.discord}>Discord</a>.</span></li>
+        <li><Icon name="star" size={20} /> <span>A star on <a href={SITE.repo} data-star>GitHub</a>, so other people find it</span></li>
+        <li><Icon name="send" size={20} /> <span>Telling a friend, or writing about how you use it</span></li>
+        <li><Icon name="flag" size={20} /> <span><a href={`${SITE.repo}/issues`}>Reporting a bug</a> or suggesting a feature</span></li>
+        <li><Icon name="git-branch" size={20} /> <span>Improving the docs, or sending a pull request</span></li>
+        <li><Icon name="messages-square" size={20} /> <span>Saying hello on <a href={SITE.discord}>Discord</a></span></li>
+        <li><Icon name="shopping-cart" size={20} /> <span><a href={SITE.merch} data-merch>Wearing it</a>: tees, mugs and totes from the OpenTodo shop</span></li>
       </ul>
-      <div class="cta-row center support-discord"><DiscordButton /></div>
     </div>
   </section>
 
