@@ -1,0 +1,31 @@
+---
+// /privacy/: what the app, the phone apps, the demo and this website do with data. The app's part mirrors SECURITY.md and docs/server.md
+// in its repository; a change there changes this page, in every language (src/i18n/).
+import Base from '../layouts/Base.astro';
+import { SITE } from '../lib/site';
+import { fill, site } from '../i18n';
+const { lang, t } = site(Astro.url.pathname);
+const w = t.privacy;
+const links = { security: SITE.security, demo: SITE.demo, repo: SITE.repo, siteRepo: SITE.siteRepo };
+
+const updated = '2026-12-23';
+const day = (s: string) => new Date(`${s}T00:00:00Z`).toLocaleDateString(lang === 'en' ? 'en-GB' : lang, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+---
+<Base title={w.title} description={w.description}>
+  <section class="page-head">
+    <div class="wrap narrow">
+      <h1>{w.h1}</h1>
+      <p class="lede">{fill(w.lede, { date: day(updated) })}</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top: 0">
+    <div class="wrap narrow prose">
+      {w.sections.map(([title, ...text]) => <Fragment><h2>{title}</h2>{text.map((p) => <p set:html={fill(p, links)} />)}</Fragment>)}
+      <h2>{w.site}</h2>
+      <p>{SITE.analytics.websiteId ? w.counted : w.notCounted}</p>
+      <h2>{w.changes}</h2>
+      <p set:html={fill(w.changesHtml, links)} />
+    </div>
+  </section>
+</Base>

@@ -1,0 +1,98 @@
+---
+// The home page, light like OpenTodo Read's: what Family is, the kitchen tablet with a phone, a few real screens with
+// one sentence each, the promises, then the way in. The detail is on Features and in the guides.
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import Mark from '../components/Mark.astro';
+import Shot from '../components/Shot.astro';
+import { ECOSYSTEM_PAGE, SITE } from '../lib/site';
+import { fill, site } from '../i18n';
+const { lang, t, to } = site(Astro.url.pathname);
+const w = t.home;
+// What an English page linked from another language says of itself.
+const en = lang === 'en' ? undefined : 'en';
+
+const phones = (['shopping', 'meals', 'cleaning'] as const).map((id) => ({ shot: `phone-${id}`, ...w.phones[id] }));
+const promises = [
+  { icon: 'server', title: w.promises.server },
+  { icon: 'eye-off', title: w.promises.telemetry },
+  { icon: 'heart', title: w.promises.blame },
+  { icon: 'cloud', title: w.promises.offline },
+  { icon: 'git-branch', title: w.promises.source },
+] as const;
+---
+<Base title={w.title} bareTitle description={w.description}>
+  <section class="lp-hero" aria-labelledby="hero-title">
+    <div class="wrap lp-hero-text">
+      <a class="eco-pill" href={ECOSYSTEM_PAGE} hreflang={en}><Mark app="opentodo" size={18} /><span set:html={w.pillHtml} /><Icon name="arrow-right" size={14} /></a>
+      <h1 id="hero-title">{w.h1} <span class="accent">{w.h1b}</span></h1>
+      <p class="lp-lede">{w.lede}</p>
+      <div class="cta-row lp-ctas">
+        <a class="btn btn-primary btn-large" href={SITE.demo}>{t.chrome.demo} <Icon name="arrow-right" size={18} /></a>
+        <a class="btn btn-secondary btn-large" href={to('/run/')}>{w.run}</a>
+      </div>
+      <p class="lp-note"><a class="beta-pill" href={SITE.why} hreflang={en}><span>{w.early}</span>{t.chrome.why} <Icon name="arrow-right" size={14} /></a></p>
+    </div>
+    <div class="wrap">
+      <div class="home-stage">
+        <figure class="device device-tablet"><Shot name="tablet-today" alt={w.tabletAlt} eager sizes="(min-width: 1100px) 960px, 100vw" /></figure>
+        <figure class="device device-phone"><Shot name="phone-today" alt={w.phoneAlt} widths={[320, 480, 780]} sizes="240px" /></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="lp-sec lp-band" aria-labelledby="tablet-title">
+    <div class="wrap lp-split lp-flip">
+      <div>
+        <h2 id="tablet-title">{w.tabletTitle}</h2>
+        <p class="lp-intro">{w.tabletText}</p>
+      </div>
+      <figure class="device device-tablet"><Shot name="tablet-one" alt={w.tabletOneAlt} sizes="(min-width: 960px) 680px, 100vw" /></figure>
+    </div>
+  </section>
+
+  <section class="lp-sec" aria-labelledby="week-title">
+    <div class="wrap">
+      <h2 id="week-title">{w.weekTitle}</h2>
+      <ul class="phones">
+        {phones.map((p) => (
+          <li>
+            <figure class="device device-phone"><Shot name={p.shot} alt={p.alt} widths={[320, 480, 780]} sizes="272px" /></figure>
+            <div><h3>{p.title}</h3><p>{p.text}</p></div>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="lp-sec lp-band" aria-labelledby="turns-title">
+    <div class="wrap lp-split">
+      <div>
+        <h2 id="turns-title">{w.turnsTitle}</h2>
+        <p class="lp-intro">{w.turnsText}</p>
+      </div>
+      <figure class="device device-phone"><Shot name="phone-turns" alt={w.turnsAlt} widths={[320, 480, 780]} sizes="304px" /></figure>
+    </div>
+  </section>
+
+  <section class="lp-sec" aria-labelledby="yours-title">
+    <div class="wrap">
+      <h2 id="yours-title">{w.yoursTitle}</h2>
+      <p class="lp-intro" set:html={fill(w.yoursHtml, { opentodo: lang === 'en' ? 'https://open-todo.app' : `https://open-todo.app/${lang}/` })} />
+      <ul class="lp-promises">
+        {promises.map((p) => <li><Icon name={p.icon} size={18} /><span>{p.title}</span></li>)}
+      </ul>
+    </div>
+  </section>
+
+  <section class="lp-end" aria-labelledby="end-title">
+    <div class="wrap">
+      <h2 id="end-title">{w.end}</h2>
+      <p class="lp-more-links"><a href={to('/features/')}>{w.every}</a><a href="/docs/platforms/" hreflang={en}>{w.install}</a><a href="/docs/" hreflang={en}>{t.chrome.nav.docs}</a></p>
+      <div class="cta-row center lp-ctas">
+        <a class="btn btn-primary btn-large" href={SITE.demo}>{t.chrome.demo} <Icon name="arrow-right" size={18} /></a>
+        <a class="btn btn-secondary btn-large" href={to('/run/')}>{w.run}</a>
+      </div>
+    </div>
+  </section>
+</Base>
