@@ -1,12 +1,16 @@
 ---
 // A real screen of OpenTodo Family, in the visitor's light or dark: two pictures, AVIF and WebP in
 // several widths, the dark one chosen by prefers-color-scheme. Shots are taken from the app's
-// demo (scripts/app-shots.mjs) and live in src/assets/shots/<name>-<light|dark>.png.
+// demo (scripts/app-shots.mjs) and live in src/assets/shots/<name>-<light|dark>.png; on an Italian page,
+// <name>-it-<light|dark>.png.
 import { getImage } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
+import { splitLang } from '../i18n';
 
 interface Props { name: string; alt: string; widths?: number[]; sizes: string; eager?: boolean; class?: string }
-const { name, alt, widths = [640, 960, 1280, 1920, 2560], sizes, eager = false, class: cls } = Astro.props;
+const { name: base, alt, widths = [640, 960, 1280, 1920, 2560], sizes, eager = false, class: cls } = Astro.props;
+const [lang] = splitLang(Astro.url.pathname);
+const name = lang === 'en' ? base : `${base}-${lang}`;
 const files = import.meta.glob<{ default: ImageMetadata }>('../assets/shots/*.png', { eager: true });
 const pick = (scheme: 'light' | 'dark') => {
   const f = files[`../assets/shots/${name}-${scheme}.png`] ?? files[`../assets/shots/${name}-light.png`];

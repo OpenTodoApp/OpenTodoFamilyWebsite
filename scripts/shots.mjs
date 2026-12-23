@@ -4,7 +4,7 @@ import { chromium } from '@playwright/test';
 import fs from 'node:fs';
 
 const base = process.env.SITE_URL ?? 'http://127.0.0.1:4321';
-const pages = { home: '/', features: '/features/', run: '/run/', docs: '/docs/', using: '/docs/using/', platforms: '/docs/platforms/', support: '/support/', privacy: '/privacy/' };
+const pages = { home: '/', features: '/features/', run: '/run/', docs: '/docs/', using: '/docs/using/', platforms: '/docs/platforms/', support: '/support/', privacy: '/privacy/', 'it-home': '/it/', 'it-features': '/it/features/', 'it-run': '/it/run/', 'it-support': '/it/support/', 'it-privacy': '/it/privacy/' };
 fs.mkdirSync('shots', { recursive: true });
 const browser = await chromium.launch(process.env.CHROMIUM ? { executablePath: process.env.CHROMIUM } : {});
 for (const width of [390, 1280]) {

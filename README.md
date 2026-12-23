@@ -34,12 +34,15 @@ GitHub Actions runs them, OpenSpec validation and a build of the image on every 
 ## Where things are
 
 - `src/lib/site.ts`: every address, and the three apps of the ecosystem.
+- `src/i18n/`: the words of the site in English and Italian, the same shape; the pages that use them are in `src/views/`,
+  shown by `src/pages/` and `src/pages/it/`. Change both languages together.
 - `src/lib/features.ts`: what is on `/features/`, each with the guide that explains it.
 - `src/content/guide/`: the app's guides (`docs/` in its repository), shown at `/docs/`. Never edit them here: refresh them
   with `npm run guide:sync`.
 - `src/styles/tokens.css`: OpenTodo's design tokens. `site.css`: the styles shared with Read's website, then Family's own.
 - `src/assets/shots/`: the real app, `<name>-light.png` and `<name>-dark.png` (2x). `Shot.astro` shows the one that
-  matches the visitor's colour scheme. `npm run app-shots` takes them again from the app's demo.
+  matches the visitor's colour scheme. `npm run app-shots` takes them again from the app's demo,
+  `SHOT_LANG=it npm run app-shots` those of the Italian pages (`<name>-it-…`).
 - `scripts/shots.mjs`: screenshots of this site for a pull request (`shots/`, 390 and 1280 px, light and dark).
   `scripts/og.mjs`: draws `public/og.png`, the link preview.
 

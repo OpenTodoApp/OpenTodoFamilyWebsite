@@ -3,7 +3,7 @@ import AxeBuilder from '@axe-core/playwright';
 
 // Every page, at 360 and 1280 px, in light and dark: no serious or critical axe violation (WCAG 2.2 AA),
 // no horizontal scroll, no error in the console (which includes anything the CSP refuses).
-const pages = ['/', '/features/', '/run/', '/docs/', '/docs/install/', '/docs/platforms/', '/docs/coolify/', '/docs/using/', '/docs/in-opentodo/', '/docs/mealie/', '/docs/server/', '/docs/troubleshooting/', '/support/', '/privacy/', '/404.html'];
+const pages = ['/', '/features/', '/run/', '/docs/', '/docs/install/', '/docs/platforms/', '/docs/coolify/', '/docs/using/', '/docs/in-opentodo/', '/docs/mealie/', '/docs/server/', '/docs/troubleshooting/', '/support/', '/privacy/', '/404.html', '/it/', '/it/features/', '/it/run/', '/it/support/', '/it/privacy/'];
 for (const scheme of ['light', 'dark'] as const) {
   for (const width of [360, 1280]) {
     test.describe(`${scheme} ${width}px`, () => {
@@ -37,6 +37,20 @@ test('the menu opens without JavaScript', async ({ browser }) => {
   await page.locator('.nav-menu summary').click();
   await expect(page.locator('.menu-panel a', { hasText: 'Run it' })).toBeVisible();
   await ctx.close();
+});
+
+test('from a page to its Italian version and back, and the guides say they are in English', async ({ page }) => {
+  await page.route('https://analytics.pixari.dev/**', (r) => r.fulfill({ status: 200, contentType: 'text/javascript', body: '' }));
+  await page.goto('/run/');
+  await expect(page.locator('link[hreflang="it"]')).toHaveAttribute('href', 'https://family.open-todo.app/it/run/');
+  await page.getByRole('link', { name: 'Italiano' }).click();
+  await expect(page).toHaveURL(/\/it\/run\/$/);
+  await expect(page.locator('html')).toHaveAttribute('lang', 'it');
+  await expect(page.locator('.nav-desktop a[href="/docs/"]')).toHaveAttribute('hreflang', 'en');
+  await page.getByRole('link', { name: 'English' }).click();
+  await expect(page).toHaveURL(/\/run\/$/);
+  await page.goto('/docs/install/');
+  await expect(page.getByRole('link', { name: 'Italiano' })).toHaveAttribute('href', '/it/');
 });
 
 test('the common events are counted, never what is copied', async ({ page }) => {

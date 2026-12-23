@@ -1,0 +1,51 @@
+---
+// /features/: what Family does, a card each, from src/lib/features.ts. A card's title leads to the guide that explains it.
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import Shot from '../components/Shot.astro';
+import { GROUPS } from '../lib/features';
+import { SITE } from '../lib/site';
+import { site } from '../i18n';
+const { t, to, hreflang } = site(Astro.url.pathname);
+const w = t.features;
+---
+<Base title={w.title} description={w.description}>
+  <div class="page-head feat-head">
+    <div class="wrap">
+      <h1>{w.h1}</h1>
+      <nav class="feat-jump" aria-label={w.groups}>
+        {GROUPS.map((g) => <a href={`#${g.id}`}>{w.group[g.id]} <span>{g.features.length}</span></a>)}
+      </nav>
+    </div>
+  </div>
+
+  {GROUPS.map((g, i) => (
+    <section class:list={['feat-group', { 'lp-band': i % 2 === 0 }]} id={g.id} aria-labelledby={`${g.id}-title`}>
+      <div class="wrap">
+        <header class="feat-group-head"><h2 id={`${g.id}-title`}>{w.group[g.id]}</h2></header>
+        <ul class="fam-feats">
+          {g.features.map((f) => ({ ...f, ...w.items[f.id]! })).map((f) => (
+            <li class:list={['fam-feat', { 'fam-wide': f.wide }]} id={f.id}>
+              <div>
+                {f.icon && <Icon name={f.icon} size={22} />}
+                <h3><a href={f.guide} hreflang={hreflang(f.guide)}>{f.title}</a></h3>
+                <p>{f.text}</p>
+              </div>
+              {f.shot && <figure class:list={['fam-pic', { 'fam-pic-end': f.end }]}><Shot name={f.shot} alt={f.alt!} widths={f.wide ? [640, 960, 1280] : [320, 480, 780]} sizes={f.wide ? '(min-width: 1024px) 720px, 90vw' : '272px'} /></figure>}
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  ))}
+
+  <section class="lp-end" aria-labelledby="end-title">
+    <div class="wrap">
+      <h2 id="end-title">{w.end}</h2>
+      <div class="cta-row center lp-ctas">
+        <a class="btn btn-primary btn-large" href={SITE.demo}>{t.chrome.demo} <Icon name="arrow-right" size={18} /></a>
+        <a class="btn btn-secondary btn-large" href={to('/run/')}>{t.home.run}</a>
+      </div>
+    </div>
+  </section>
+</Base>

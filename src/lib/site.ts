@@ -38,13 +38,13 @@ export type AppId = (typeof ECOSYSTEM)[number]['id'];
 /** How the three apps fit together: a page of Read's website. */
 export const ECOSYSTEM_PAGE = 'https://read.open-todo.app/ecosystem/';
 
-/** The header's destinations. */
+/** The header's destinations; their names are in src/i18n/ under the same ids. */
 export const NAV = [
-  { href: '/features/', label: 'Features' },
-  { href: '/run/', label: 'Run it' },
-  { href: '/docs/', label: 'Guides' },
-  { href: '/support/', label: 'Support' },
-];
+  { id: 'features', href: '/features/' },
+  { id: 'run', href: '/run/' },
+  { id: 'docs', href: '/docs/' },
+  { id: 'support', href: '/support/' },
+] as const;
 
 /** The maintainer (as OpenTodo's website, src/content/authors.json). */
 export const MAINTAINER = { name: 'Raffaele Pizzari', url: 'https://pixari.dev' };
