@@ -47,6 +47,7 @@ const graph = {
     <link rel="sitemap" href="/sitemap-index.xml" />
     <!-- Analytics (Umami, self-hosted, no cookies): this website only; the app never loads analytics. -->
     {SITE.analytics.websiteId && <script is:inline defer src={SITE.analytics.src} data-website-id={SITE.analytics.websiteId} data-exclude-hash="true"></script>}
+    {SITE.analytics.websiteId && <script is:inline defer src="/events.js"></script>}
     <script type="application/ld+json" set:html={JSON.stringify(graph).replace(/</g, '\\u003c')} />
   </head>
   <body>
