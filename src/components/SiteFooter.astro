@@ -2,7 +2,7 @@
 // The footer: Family's name tied to the ecosystem, three short link groups, one line of licences.
 import Mark from './Mark.astro';
 import Icon from './Icon.astro';
-import { ECOSYSTEM, ECOSYSTEM_PAGE, SITE } from '../lib/site';
+import { BLOG, ECOSYSTEM, ECOSYSTEM_PAGE, SITE } from '../lib/site';
 import type { IconName } from '../lib/icons';
 import { fill, site, versionsOf } from '../i18n';
 const { lang, t, to, hreflang } = site(Astro.url.pathname);
@@ -11,7 +11,7 @@ const c = t.chrome;
 const others = (versionsOf(Astro.url.pathname).length ? versionsOf(Astro.url.pathname) : versionsOf('/')).filter((v) => v.lang !== lang);
 const year = new Date().getFullYear();
 const groups: [string, [string, string][]][] = [
-  ['Family', [[c.nav.features, '/features/'], [c.nav.run, '/run/'], [c.nav.docs, '/docs/'], [c.why, SITE.why], [c.demo, SITE.demo]]],
+  ['Family', [[c.nav.features, '/features/'], [c.nav.run, '/run/'], [c.nav.docs, '/docs/'], [c.nav.blog, BLOG], [c.why, SITE.why], [c.demo, SITE.demo]]],
   [c.groupEcosystem, [...ECOSYSTEM.filter((a) => a.id !== 'family').map((a) => [a.name, a.href] as [string, string]), [c.fit, ECOSYSTEM_PAGE]]],
   [c.groupProject, [[c.supportFamily, '/support/'], [c.source, SITE.repo], [c.changelog, SITE.changelog], [c.security, SITE.security]]],
 ];
@@ -36,7 +36,7 @@ const community: { label: string; href: string; icon: IconName }[] = [
       {groups.map(([title, items]) => (
         <nav aria-label={title} class="footer-group">
           <h2>{title}</h2>
-          <ul>{items.map(([label, href]) => <li><a href={to(href)} hreflang={href.startsWith('/') ? hreflang(href) : undefined}>{label}</a></li>)}</ul>
+          <ul>{items.map(([label, href]) => <li><a href={to(href)} hreflang={href.startsWith('/') || href === BLOG ? hreflang(href) : undefined}>{label}</a></li>)}</ul>
         </nav>
       ))}
     </div>

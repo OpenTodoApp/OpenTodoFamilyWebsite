@@ -1,0 +1,2 @@
+- [x] Links, words and specs
+- [x] Checks

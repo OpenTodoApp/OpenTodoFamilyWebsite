@@ -4,7 +4,7 @@ export const en = {
   chrome: {
     skip: 'Skip to content', main: 'Main', menu: 'Menu', demo: 'Try the demo',
     ecosystem: 'The OpenTodo ecosystem', fit: 'How they fit',
-    nav: { features: 'Features', run: 'Run it', docs: 'Guides', support: 'Support' },
+    nav: { features: 'Features', run: 'Run it', docs: 'Guides', blog: 'Blog', support: 'Support' },
     tagline: 'Chores, shopping and meals for the people you live with. On your own server.',
     madeByHtml: 'Made by the people who make <a href="{opentodo}">OpenTodo</a>.',
     groupEcosystem: 'Ecosystem', groupProject: 'Project', community: 'Community',

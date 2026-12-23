@@ -38,11 +38,15 @@ export type AppId = (typeof ECOSYSTEM)[number]['id'];
 /** How the three apps fit together: one page for all of them, on OpenTodo's website, in English. */
 export const ECOSYSTEM_PAGE = 'https://open-todo.app/ecosystem/';
 
+/** The ecosystem's one blog, on OpenTodo's website, in English. */
+export const BLOG = 'https://open-todo.app/blog/';
+
 /** The header's destinations; their names are in src/i18n/ under the same ids. */
 export const NAV = [
   { id: 'features', href: '/features/' },
   { id: 'run', href: '/run/' },
   { id: 'docs', href: '/docs/' },
+  { id: 'blog', href: BLOG },
   { id: 'support', href: '/support/' },
 ] as const;
 
