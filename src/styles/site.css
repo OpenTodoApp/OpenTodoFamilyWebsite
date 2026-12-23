@@ -598,3 +598,6 @@ a.btn-sponsor, a.btn-sponsor:hover, a.btn-sponsor:visited { color: #24292f; text
 .prose .platform-links li { margin: 0; padding: 0; }
 .platform-links a { display: inline-flex; align-items: center; min-height: 40px; padding: 0 0.95rem; color: var(--strong); text-decoration: none; }
 .platform-links li:hover { border-color: var(--accent); }
+
+/* The narrowest phones: the longer "Prova la demo" fits beside the name. */
+@media (max-width: 379px) { .site-header .header-demo { padding-inline: 0.45rem; font-size: 0.8125rem; } }
