@@ -1,4 +1,4 @@
-// Copies the app's guides (docs/*.md in OpenTodoFamily) into src/content/guide, from which /docs/ is built. Never edit them here.
+// Copies the app's guides (docs/*.md in OpenTodo Family) into src/content/guide, from which /docs/ is built. Never edit them here.
 // Source: the app's main branch, or a checkout: npm run guide:sync [-- ../OpenTodoFamily]
 import fs from 'node:fs';
 import path from 'node:path';

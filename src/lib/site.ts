@@ -2,7 +2,7 @@
 // (README.md, docs/, CHANGELOG.md); re-read them when the app changes.
 const REPO = 'https://github.com/OpenTodoApp/OpenTodoFamily';
 export const SITE = {
-  name: 'OpenTodoFamily',
+  name: 'OpenTodo Family',
   url: 'https://family.open-todo.app',
   demo: 'https://demo-family.open-todo.app',
   repo: REPO,

@@ -10,7 +10,7 @@ import { SITE } from '../lib/site';
 
 interface Props { title: string; description: string; bareTitle?: boolean }
 const { title, description, bareTitle = false } = Astro.props;
-const fullTitle = bareTitle || title.includes('OpenTodoFamily') ? title : `${title} · OpenTodoFamily`;
+const fullTitle = bareTitle || title.includes('OpenTodo Family') ? title : `${title} · OpenTodo Family`;
 const canonical = new URL(Astro.url.pathname, SITE.url).href;
 const image = `${SITE.url}/og.png`;
 const graph = {
@@ -34,7 +34,7 @@ const graph = {
     <link rel="canonical" href={canonical} />
     <meta property="og:type" content="website" />
     <meta property="og:url" content={canonical} />
-    <meta property="og:site_name" content="OpenTodoFamily" />
+    <meta property="og:site_name" content="OpenTodo Family" />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:image" content={image} />

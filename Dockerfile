@@ -1,4 +1,4 @@
-# The OpenTodoFamily website: built with Astro, served by nginx, as OpenTodo Read's website.
+# The OpenTodo Family website: built with Astro, served by nginx, as OpenTodo Read's website.
 # Coolify: build pack Dockerfile, base directory /, port 80, domain https://family.open-todo.app. No variables.
 
 # 1. Build the static pages.

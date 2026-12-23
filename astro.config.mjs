@@ -1,5 +1,5 @@
 // @ts-check
-// The OpenTodoFamily website: static pages built by Astro, served by nginx (Dockerfile), deployed with Coolify.
+// The OpenTodo Family website: static pages built by Astro, served by nginx (Dockerfile), deployed with Coolify.
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 

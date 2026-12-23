@@ -7,21 +7,21 @@ import { SITE } from '../lib/site';
 const updated = '2026-12-23';
 const day = (s: string) => new Date(`${s}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 ---
-<Base title="Privacy policy" description="What OpenTodoFamily, its demo and this website do with your data: it stays on your own server, and nothing is sent to the developer, from the server or the phone apps.">
+<Base title="Privacy policy" description="What OpenTodo Family, its demo and this website do with your data: it stays on your own server, and nothing is sent to the developer, from the server or the phone apps.">
   <section class="page-head">
     <div class="wrap narrow">
       <h1>Your home stays on your server.</h1>
-      <p class="lede">OpenTodoFamily is software you run yourself. The developer runs no service that your home’s data passes through. Last updated on {day(updated)}.</p>
+      <p class="lede">OpenTodo Family is software you run yourself. The developer runs no service that your home’s data passes through. Last updated on {day(updated)}.</p>
     </div>
   </section>
 
   <section class="section" style="padding-top: 0">
     <div class="wrap narrow prose">
       <h2>The app and its server</h2>
-      <p>The OpenTodoFamily server talks to your OpenTodo, where chores, lists and meals are kept. It keeps sign-ins, its settings, people’s photos and the home’s picture on the machine you run it on. It sends no telemetry. Beyond your OpenTodo it contacts only what you turn on: the push service of a browser (Apple’s, Google’s, Mozilla’s or Microsoft’s) for notifications, and your Mealie. Notifications never say whose or what. What protects it is in <a href={SITE.security}>Security</a>. Whoever runs a server is responsible for the data on it.</p>
+      <p>The OpenTodo Family server talks to your OpenTodo, where chores, lists and meals are kept. It keeps sign-ins, its settings, people’s photos and the home’s picture on the machine you run it on. It sends no telemetry. Beyond your OpenTodo it contacts only what you turn on: the push service of a browser (Apple’s, Google’s, Mozilla’s or Microsoft’s) for notifications, and your Mealie. Notifications never say whose or what. What protects it is in <a href={SITE.security}>Security</a>. Whoever runs a server is responsible for the data on it.</p>
 
       <h2>The Android and iPhone apps</h2>
-      <p>The apps collect nothing and send nothing to the developer or to anyone else. They talk only to the OpenTodoFamily server whose address you type, or scan, at the first start: your home’s own server, run by you or by someone you chose. What you write there, such as chores, lists, meals, the calendar, and people’s names and photos, is kept on that server under the rules of whoever runs it.</p>
+      <p>The apps collect nothing and send nothing to the developer or to anyone else. They talk only to the OpenTodo Family server whose address you type, or scan, at the first start: your home’s own server, run by you or by someone you chose. What you write there, such as chores, lists, meals, the calendar, and people’s names and photos, is kept on that server under the rules of whoever runs it.</p>
       <p>The phone keeps the server’s address, the time of the daily notification and what the app needs to work without a network; on Android this is left out of the cloud backup. <strong>Open another home</strong> in Settings deletes all of it, and so does removing the app. Notifications come from your server, read by the app itself in the background, with no push service in between. The camera and photos are used only when you choose a photo for a face, and the photo goes only to your server. <strong>Try the demo</strong> opens the public demo below.</p>
       <p>The apps are made for the grown-ups who run a home and are not directed at children.</p>
       <h2>The public demo</h2>

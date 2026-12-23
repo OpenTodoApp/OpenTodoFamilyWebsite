@@ -1,9 +1,9 @@
 <h1 align="center">
   <img src="public/favicon.svg" width="72" alt="">
-  <br>OpenTodoFamily website
+  <br>OpenTodo Family website
 </h1>
 
-<p align="center">The website of <a href="https://github.com/OpenTodoApp/OpenTodoFamily">OpenTodoFamily</a>, the home app of the <a href="https://open-todo.app">OpenTodo</a> ecosystem.<br>
+<p align="center">The website of <a href="https://github.com/OpenTodoApp/OpenTodoFamily">OpenTodo Family</a>, the home app of the <a href="https://open-todo.app">OpenTodo</a> ecosystem.<br>
 Live at <a href="https://family.open-todo.app">family.open-todo.app</a>; the demo runs at <a href="https://demo-family.open-todo.app">demo-family.open-todo.app</a>.</p>
 
 It is built with [Astro](https://astro.build) to static files and served by nginx, like
@@ -56,4 +56,4 @@ nothing is loaded, and the footer and the privacy page say that nothing is count
 ## Licence
 
 The site's code is [MIT](LICENSE). The Inter font is under the [OFL](public/fonts/OFL-Inter.txt). The icons are
-[Lucide](src/lib/LICENSE-lucide.txt) (ISC). OpenTodoFamily itself is AGPL-3.0.
+[Lucide](src/lib/LICENSE-lucide.txt) (ISC). OpenTodo Family itself is AGPL-3.0.
