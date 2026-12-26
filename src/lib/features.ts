@@ -13,7 +13,7 @@ export const GROUPS: Group[] = [
       { id: 'today', shot: 'phone-today', guide: using('today') },
       { id: 'coming', shot: 'phone-days', guide: using('today') },
       { id: 'dates', shot: 'phone-home', guide: using('dates') },
-      { id: 'calendars', icon: 'calendar-days', guide: using('calendars') },
+      { id: 'calendars', icon: 'calendar-days', guide: using('the-calendar') },
       { id: 'grabs', icon: 'hand', guide: using('today') },
       { id: 'notifications', icon: 'bell', guide: using('on-your-phone') },
     ],

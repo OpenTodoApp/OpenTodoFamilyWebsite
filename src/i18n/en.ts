@@ -48,7 +48,7 @@ export const en = {
       today: { title: 'Yours first', text: 'What you look after comes first. “I can’t today” makes it anyone’s, for that day only.', alt: 'Today on a phone: two chores that are yours, then two up for grabs' },
       coming: { title: 'Coming up', text: 'Seven days of appointments, meals, dates and chores, with whose they are.', alt: 'Coming up: swimming, meals and chores for tomorrow, Thursday and Friday' },
       dates: { title: 'Dates', text: 'A week before a birthday your phone reminds you of the present, and the list of ideas is hidden from whoever it is for.', alt: 'Home: who lives here, and the next birthdays and trips with the days left' },
-      calendars: { title: 'Calendars, and who drives', text: 'Add school or work calendars by their address. Tap an appointment to say who drops off and who picks up. Read only.' },
+      calendars: { title: 'A calendar, and who drives', text: 'The home writes its appointments, once or every week, and says who drops off and who picks up. Calendars from school or work show beside them.' },
       grabs: { title: 'Up for grabs', text: 'A chore nobody has can be taken with one tap. From midday it is offered to one person, who can say “Not today”.' },
       notifications: { title: 'Few notifications', text: 'Someone asks you, someone answers, and once a day if you have chores. Off until you turn them on.' },
       shopping: { title: 'Shopping by aisle', text: 'Write “milk, 6 eggs and bread” and each thing goes to its aisle. Move one once and the app remembers.', alt: 'The shopping list sorted by aisle: fruit and veg, bakery, dairy and eggs' },
