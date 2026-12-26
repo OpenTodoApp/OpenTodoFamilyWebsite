@@ -14,10 +14,16 @@ computer the day is beside the chores. The next dates are at the end, or at the 
 
 - **Yours** is what you look after. **I can't today** makes it anyone's, for that day only.
 - **Up for grabs** is what nobody has. **I'll take it** makes it yours, for that day only.
-- **Coming up** has what belongs to no room. The rest is in Cleaning.
+- **Coming up** has what belongs to no room. The rest is in Cleaning, which opens from Home.
 - **One at a time** goes through yours with nothing else on the screen: done, later, or not today.
+- **Steps** are for a chore that is several things in order, such as closing the home at night. Add them when you make the
+  chore, or with **Change**. One at a time shows them one by one, and the last one finishes the chore. A chore that repeats
+  begins with the first one again. In OpenTodo they are its subtasks.
 - The **calendar** at the top shows the next seven days: dates, appointments, meals and chores.
-- **+** adds a chore, once or again and again, also in turns. Under **More** it gets a room, and says what "done" means.
+- **+** adds anything: write it as you would say it, and it becomes a chore, an appointment, shopping or a meal. You see
+  what it understood before you add it; a tap on **Chore**, **Appointment**, **Shopping** or **Meal** puts it right.
+  **Details** opens the rest: a chore can come again and again, also in turns, and under **More** it gets a room, and says
+  what "done" means. The sentence is read on your device and sent nowhere.
 
 When nothing is left, Today shows the faces of those who did something.
 
@@ -29,7 +35,7 @@ app: what a family does with them is up to them.
 
 ## The cleaning plan
 
-In **Cleaning**, choose **Make the cleaning plan**. With rooms there already, it is **Add** beside them.
+In **Home → Cleaning**, choose **Make the cleaning plan**. With rooms there already, it is **Add** beside them.
 
 1. **Which rooms?** Choose from those that are ready, or write another.
 2. **What, and how often?** Each room proposes what to clean. Leave out what you do not need, and name a cleaning day if
@@ -59,7 +65,8 @@ becomes anyone's, and all of it comes back by itself when you do.
 ## Lists
 
 **Shopping** comes first. Write "milk, 6 eggs and bread" and each thing goes to its aisle; move one once and the app
-remembers. The button above the list changes the aisles and their order.
+remembers. A tap puts a thing in the cart, and a tap there puts it back. **Change**, or a long press on a thing, moves it or
+takes it off; **Aisles** beside it changes the aisles and their order.
 
 **+** makes another list: for a suitcase, a party, a present. Only you see it, or some people, or everyone. Sharing asks for
 your OpenTodo password, or an [admin token](/docs/install/#an-account-without-a-password) when your account has none. Whoever may not see a list finds no trace of it, and the shared tablet shows only those for everyone.
@@ -115,6 +122,27 @@ they still see the home's lists there.
 
 **Roles** are optional. One says whether its people may change people and roles, and whether they may change chores and areas.
 Ticking, taking and shopping are always allowed.
+
+## Two homes
+
+Does someone of you live in two places? Turn on **Settings → Two homes** and give both a name. It is off until you do.
+
+Then open a person in Home, **Lives in…**, and choose one home or **Both**. For both, say how often they go from one to the
+other: a week each, two weeks each, 2, 2 and 3 days, 5 and 2 days, every other weekend, or no rhythm at all. Below are the
+next weeks: tap a day to put it in the other home, for a holiday or a swap.
+
+**Home** shows who is where today and until when, the **Calendar** who is where on each day, and **Today** who goes to the
+other home today or tomorrow.
+
+**Rooms** can be in one of the two: open one in **Cleaning**, choose **Change the area**, and say where it is. Its chores
+are then for whoever is there. If it is the turn of someone who is in the other home that day, the next one has it, and it
+comes back by itself. Today shows what there is to do in the home where you are. On a shared screen, **Settings → Where is
+this screen?** says which home it shows.
+
+Whoever goes by a rhythm can have a bag too: **Something to bring**, below the weeks. It is a chore the day before each change.
+
+Lists and meals stay the same for everyone, and everyone sees both homes. Someone with a [helper’s
+link](#someone-who-helps-now-and-then) is not told who lives where.
 
 ## Someone who helps now and then
 
@@ -175,13 +203,31 @@ In the **app** for Android, iPhone and iPad ([Apps](https://github.com/OpenTodoA
 the phone and arrives on time, even without a network; the others reach the app when it looks at your server, about every
 half hour on Android and when iOS allows on an iPhone, so they can come later than in a browser.
 
-## Calendars
+## The calendar
+
+**Calendar** has what the home writes down itself, its dates, and the other calendars it reads. A phone shows one day after
+the other, or the month; a tablet or a computer seven days side by side, and a face above them shows one person's.
+
+**+** adds an appointment: what, whose, when and where. It can be one person's, several people's or everyone's, and come
+back every week or two. A change goes for every time it comes back.
+
+Does someone need a lift, to the station or to swimming? Choose **Someone drops off or picks up** and say who, or leave it
+to anyone. Each is a chore of that day, and moves or goes away with the appointment.
+
+**Something to bring** takes one thing per line: towel, goggles. The day before, the bag is a chore of whoever the
+appointment is for, or anyone's, with a tick for each thing. When the appointment comes back, so does the bag, with nothing
+ticked. It works for appointments of other calendars too, one at a time.
+
+In OpenTodo, appointments are tasks of the list **People**, in the section **Appointments**. When their day is over, Family
+ticks them there, or moves them to the next time.
+
+## Other calendars
 
 They need OpenTodo 1.21.1 or later; with an older one, Settings does not mention them. The owner of OpenTodo turns them on
 there once, in **Settings → Integrations → Calendars → Feeds**, unless you installed both with our Compose file.
 
 In **Settings → Calendars**, add a calendar by its address, often called secret or iCal address and ending in `.ics`, and say
-whose it is. OpenTodo reads it, usually once an hour, and everyone here sees its events in Today. Nothing is ever written to it.
+whose it is. OpenTodo reads it, usually once an hour, and everyone here sees its events in Today and in Calendar. Nothing is ever written to it.
 
 Tap an appointment to say **who drops off and who picks up**: a person, or anyone. Each is a chore of that day, with the
 appointment's time, and moves along when the appointment moves to another day. Tap a chosen face again to take it away. If the

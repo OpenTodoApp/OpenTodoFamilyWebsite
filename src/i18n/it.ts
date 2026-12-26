@@ -48,7 +48,7 @@ export const it: Words = {
       today: { title: 'Prima le tue', text: 'Per prime vedi le cose di cui ti occupi tu. Con «Oggi non riesco» può farle chiunque, solo per quel giorno.', alt: 'Oggi sul telefono: due faccende tue, poi quelle da prendere' },
       coming: { title: 'Prossimi giorni', text: 'Sette giorni di appuntamenti, pasti, date e faccende, con di chi sono.', alt: 'Prossimi giorni: nuoto, pasti e faccende di domani e giovedì' },
       dates: { title: 'Date', text: 'Una settimana prima di un compleanno il telefono ti ricorda il regalo, e chi lo riceve non vede la lista delle idee.', alt: 'Casa: chi vive qui, e i prossimi compleanni e viaggi con i giorni che mancano' },
-      calendars: { title: 'Calendari, e chi accompagna', text: 'Aggiungi i calendari di scuola o lavoro con il loro indirizzo. Tocca un appuntamento per dire chi accompagna e chi riprende. In sola lettura.' },
+      calendars: { title: 'Un calendario, e chi accompagna', text: 'La casa scrive i suoi appuntamenti, una volta o ogni settimana, e dice chi accompagna e chi riprende. Accanto si vedono i calendari di scuola o lavoro.' },
       grabs: { title: 'Da prendere', text: 'Una faccenda di nessuno si prende con un tocco. Da mezzogiorno viene proposta a una persona, che può dire di no.' },
       notifications: { title: 'Poche notifiche', text: 'Quando qualcuno ti chiede qualcosa, quando ti risponde, e una volta al giorno se hai faccende. Spente finché non le attivi.' },
       shopping: { title: 'La spesa per corsia', text: 'Scrivi «latte, 6 uova e pane» e ogni cosa va nella sua corsia. Spostala una volta e l’app se lo ricorda.', alt: 'La lista della spesa in ordine di corsia: frutta e verdura, pane, latticini e uova' },
