@@ -73,7 +73,7 @@ With the analytics on, the site SHALL count, besides page views, only these even
 - **THEN** `app-switch` is counted with that app, and the link opens as it would without the analytics
 
 ### Requirement: In Italian too
-The home page, Features, Run it, Support and Privacy SHALL also be in Italian under `/it/`, with the app's own Italian words and screens of the app in Italian. The guides are the app's and stay in English: a link to them from an Italian page SHALL carry `hreflang="en"`. Every page SHALL name the other language in the footer, linking the same page, or the home page where the page has one language, and SHALL carry `hreflang` alternates when it has two. No visitor SHALL be sent to a language by their browser's settings. The switch SHALL work at phone width without JavaScript.
+The home page, Features, Run it, Support, Privacy and the Impressum SHALL also be in Italian under `/it/`, with the app's own Italian words and screens of the app in Italian. The guides are the app's and stay in English: a link to them from an Italian page SHALL carry `hreflang="en"`. Every page SHALL name the other language in the footer, linking the same page, or the home page where the page has one language, and SHALL carry `hreflang` alternates when it has two. No visitor SHALL be sent to a language by their browser's settings. The switch SHALL work at phone width without JavaScript.
 
 #### Scenario: A visitor who reads Italian
 - **WHEN** a visitor on `/run/` at 360 px, without JavaScript, chooses "Italiano" in the footer
@@ -82,3 +82,10 @@ The home page, Features, Run it, Support and Privacy SHALL also be in Italian un
 #### Scenario: A guide
 - **WHEN** a visitor on `/docs/install/` chooses "Italiano"
 - **THEN** they land on `/it/`
+
+### Requirement: Impressum
+The site SHALL have an Impressum (legal notice) at `/impressum/` with the name, postal address and email address of who is responsible for it, as the maintainer gave them, from one place in the site constants. Every page SHALL link it as "Impressum" in the last line of the footer, visible at phone width without opening a menu. The email address SHALL be text and a link. The page SHALL read at 360 px wide and without JavaScript. It SHALL be in English and Italian.
+
+#### Scenario: Looking for who runs the site
+- **WHEN** a visitor at 360 px, without JavaScript, chooses "Impressum" in the footer of any page
+- **THEN** they read the name, the postal address and info@open-todo.app

@@ -25,6 +25,13 @@ export const SITE = {
   analytics: { src: 'https://analytics.pixari.dev/script.js', websiteId: '73db3e5b-1a97-4420-a304-909524646fe5' },
 };
 
+/** Who is responsible for the site, for /impressum/ (the legal notice), as the maintainer gave it. The project's websites carry the same one. */
+export const IMPRESSUM = {
+  name: 'OpenTodo — Raffaele Pizzari',
+  address: ['c/o Online-Impressum 14658', 'Europaring 90', '53757 Sankt Augustin'],
+  email: 'info@open-todo.app',
+};
+
 /** The OpenTodo version the app needs (docs/install.md). */
 export const MIN_OPENTODO = '1.18';
 

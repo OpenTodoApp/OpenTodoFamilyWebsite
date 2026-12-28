@@ -3,7 +3,7 @@ import AxeBuilder from '@axe-core/playwright';
 
 // Every page, at 360 and 1280 px, in light and dark: no serious or critical axe violation (WCAG 2.2 AA),
 // no horizontal scroll, no error in the console (which includes anything the CSP refuses).
-const pages = ['/', '/features/', '/run/', '/docs/', '/docs/install/', '/docs/platforms/', '/docs/coolify/', '/docs/using/', '/docs/in-opentodo/', '/docs/mealie/', '/docs/server/', '/docs/troubleshooting/', '/support/', '/privacy/', '/404.html', '/it/', '/it/features/', '/it/run/', '/it/support/', '/it/privacy/'];
+const pages = ['/', '/features/', '/run/', '/docs/', '/docs/install/', '/docs/platforms/', '/docs/coolify/', '/docs/using/', '/docs/in-opentodo/', '/docs/mealie/', '/docs/server/', '/docs/troubleshooting/', '/support/', '/privacy/', '/impressum/', '/404.html', '/it/', '/it/features/', '/it/run/', '/it/support/', '/it/privacy/', '/it/impressum/'];
 for (const scheme of ['light', 'dark'] as const) {
   for (const width of [360, 1280]) {
     test.describe(`${scheme} ${width}px`, () => {
@@ -36,6 +36,20 @@ test('the menu opens without JavaScript', async ({ browser }) => {
   await page.goto('/');
   await page.locator('.nav-menu summary').click();
   await expect(page.locator('.menu-panel a', { hasText: 'Run it' })).toBeVisible();
+  await ctx.close();
+});
+
+test('the Impressum is in the footer, and shows its address without JavaScript', async ({ browser }) => {
+  const ctx = await browser.newContext({ javaScriptEnabled: false, viewport: { width: 360, height: 800 } });
+  const page = await ctx.newPage();
+  await page.route('https://analytics.pixari.dev/**', (r) => r.fulfill({ status: 200, contentType: 'text/javascript', body: '' }));
+  for (const [from, to] of [['/docs/', '/impressum/'], ['/it/', '/it/impressum/']]) {
+    await page.goto(from);
+    await page.locator('footer').getByRole('link', { name: 'Impressum', exact: true }).click();
+    await expect(page).toHaveURL((url) => url.pathname === to);
+    await expect(page.locator('main')).toContainText('53757 Sankt Augustin');
+    await expect(page.locator('main').getByRole('link', { name: 'info@open-todo.app' })).toHaveAttribute('href', 'mailto:info@open-todo.app');
+  }
   await ctx.close();
 });
 
