@@ -109,6 +109,8 @@ export const en = {
     description: 'What OpenTodo Family, its demo and this website do with your data: it stays on your own server, and nothing is sent to the developer, from the server or the phone apps.',
     h1: 'Your home stays on your server.',
     lede: 'OpenTodo Family is software you run yourself. The developer runs no service that your home’s data passes through. Last updated on {date}.',
+    who: 'Who is responsible',
+    whoHtml: 'Responsible for the data of this website and the public demo: {who}, {email}. The full legal notice is in the <a href="{impressum}">Impressum</a>.',
     // A heading, then its paragraphs.
     sections: [
       ['The app and its server', 'The OpenTodo Family server talks to your OpenTodo, where chores, lists and meals are kept. It keeps sign-ins, its settings, people’s photos and the home’s picture on the machine you run it on. It sends no telemetry. Beyond your OpenTodo it contacts only what you turn on: the push service of a browser (Apple’s, Google’s, Mozilla’s or Microsoft’s) for notifications, and your Mealie. Notifications never say whose or what. What protects it is in <a href="{security}">Security</a>. Whoever runs a server is responsible for the data on it.'],
