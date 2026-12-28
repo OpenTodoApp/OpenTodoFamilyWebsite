@@ -99,6 +99,11 @@ export const it: Words = {
     },
     thanks: 'Grazie di essere qui.',
   },
+  impressum: {
+    description: 'Le note legali (Impressum) di family.open-todo.app: chi è responsabile di questo sito, il suo indirizzo postale e l’email a cui scrivere.',
+    lede: 'Le note legali di family.open-todo.app: chi è responsabile di questo sito e come contattarlo.',
+    privacyHtml: 'Cosa fa questo sito con i tuoi dati è nell’<a href="{privacy}">informativa sulla privacy</a>.',
+  },
   privacy: {
     title: 'Informativa sulla privacy',
     description: 'Cosa fanno dei tuoi dati OpenTodo Family, la sua demo e questo sito: restano sul tuo server, e né il server né le app per telefono mandano niente a chi la sviluppa.',

@@ -49,6 +49,7 @@ const community: { label: string; href: string; icon: IconName }[] = [
       <a href={`${SITE.siteRepo}/blob/main/LICENSE`}>{c.siteLicence}</a>
       <a href={SITE.siteRepo}>{c.siteSource}</a>
       <a href={to('/privacy/')}>{c.privacy}</a>
+      <a href={to('/impressum/')}>Impressum</a>
       <span>{SITE.analytics.websiteId ? c.counted : c.notCounted}</span>
     </p>
   </div>

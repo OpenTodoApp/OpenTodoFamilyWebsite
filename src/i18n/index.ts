@@ -6,7 +6,7 @@ import { it } from './it';
 export const LANGS = { en: 'English', it: 'Italiano' } as const;
 export type Lang = keyof typeof LANGS;
 /** The pages that exist in every language. A page of src/pages/it/ is listed here. */
-const TRANSLATED = ['/', '/features/', '/run/', '/support/', '/privacy/'];
+const TRANSLATED = ['/', '/features/', '/run/', '/support/', '/privacy/', '/impressum/'];
 const WORDS: Record<Lang, Words> = { en, it };
 
 /** The language of an address, and the address without it. */
