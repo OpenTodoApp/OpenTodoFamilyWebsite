@@ -33,7 +33,7 @@ GitHub Actions runs them, OpenSpec validation and a build of the image on every 
 
 ## Where things are
 
-- `src/lib/site.ts`: every address, and the three apps of the ecosystem.
+- `src/lib/site.ts`: every address, and the apps of the ecosystem.
 - `src/i18n/`: the words of the site in English and Italian, the same shape; the pages that use them are in `src/views/`,
   shown by `src/pages/` and `src/pages/it/`. Change both languages together.
 - `src/lib/features.ts`: what is on `/features/`, each with the guide that explains it.

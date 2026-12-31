@@ -35,14 +35,15 @@ export const IMPRESSUM = {
 /** The OpenTodo version the app needs (docs/install.md). */
 export const MIN_OPENTODO = '1.18';
 
-/** The OpenTodo ecosystem: the project's three apps, in the bar above the header on every page. */
+/** The OpenTodo ecosystem: the project's apps, in the bar above the header on every page. */
 export const ECOSYSTEM = [
   { id: 'opentodo', name: 'OpenTodo', href: 'https://open-todo.app' },
   { id: 'family', name: 'Family', href: '/' },
   { id: 'read', name: 'Read', href: 'https://read.open-todo.app' },
+  { id: 'wall', name: 'Wall', href: 'https://wall.open-todo.app' },
 ] as const;
 export type AppId = (typeof ECOSYSTEM)[number]['id'];
-/** How the three apps fit together: one page for all of them, on OpenTodo's website, in English. */
+/** How the apps fit together: one page for all of them, on OpenTodo's website, in English. */
 export const ECOSYSTEM_PAGE = 'https://open-todo.app/ecosystem/';
 
 /** The ecosystem's one blog, on OpenTodo's website, in English. */

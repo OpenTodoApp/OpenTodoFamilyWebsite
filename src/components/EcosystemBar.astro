@@ -1,13 +1,13 @@
 ---
-// The ecosystem bar: one thin line above the header on every page, naming the three apps of the
+// The ecosystem bar: one thin line above the header on every page, naming the apps of the
 // OpenTodo ecosystem with their marks, Family marked as the one you are on. The same bar is on
-// OpenTodo's website and OpenTodo Read's; keep the three alike.
+// the websites of OpenTodo, Read and Wall; keep them alike.
 import Mark from './Mark.astro';
 import Icon from './Icon.astro';
 import { ECOSYSTEM, ECOSYSTEM_PAGE } from '../lib/site';
 import { site } from '../i18n';
 const { lang, t, to } = site(Astro.url.pathname);
-// The websites of OpenTodo and Read have a home in Italian too.
+// The other apps' websites have a home in Italian too.
 const apps = ECOSYSTEM.map((a) => ({ ...a, href: a.id === 'family' ? to(a.href) : lang === 'en' ? a.href : `${a.href}/${lang}/` }));
 ---
 <nav class="eco-bar" aria-label={t.chrome.ecosystem}>
