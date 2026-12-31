@@ -82,7 +82,7 @@ export const en = {
   support: {
     title: 'Support OpenTodo Family', description: 'OpenTodo Family is free and open source, like every app of the OpenTodo ecosystem. How you can help if you\'d like to.',
     h1: 'Support Family',
-    ledeHtml: '<strong>Family is free, and it will stay free.</strong> Like OpenTodo and Read, it is open source, with no paid tier, no "pro" features and no ads. What you give goes to the whole OpenTodo ecosystem: its servers, its domains and the AI that helps build it.',
+    ledeHtml: '<strong>Family is free, and it will stay free.</strong> Like the rest of OpenTodo, it is open source, with no paid tier, no "pro" features and no ads. What you give goes to the whole OpenTodo ecosystem: its servers, its domains and the AI that helps build it.',
     monthly: 'Both take a one-off amount or a monthly membership.', costs: 'What it costs to run',
     note: [
       'I\'ve been building on other people\'s open-source work for years: their tools, their answers, their evenings and weekends. OpenTodo is my way of giving some of that back.',
